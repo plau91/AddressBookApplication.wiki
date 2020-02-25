@@ -15,9 +15,10 @@ Welcome to the AddressBookApplication wiki!
  -Menu class has all the menu prompts for user input to enter into our objects. This will also hold our Menu calls which are in a while else if statement. In these individual options are calls to our methods, readFromFile(), add(), remove(), find(), and list().
 #  Section B: JavaDoc URL
 # Section C: UML/Design
-![](https://photos.app.goo.gl/LwCoZcpU4e5QzTvm6)
+[UML DIAGRAM link](https://photos.app.goo.gl/gxcbQZ7zAT6auCjE9)
 See Link
 # Section D: Working ScreenShots:
 Could not complete
 # Section E: Commit History
 # Section F: Demonstrate Project
+[Youtube Link](https://youtu.be/I7s6Z2wRM1g)
